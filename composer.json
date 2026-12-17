@@ -17,8 +17,8 @@
     },
     "require": {
         "php": ">=7.0",
-        "composer/installers": "~1.0",
-        "gpocenter/graph-sdk": "^5.19",
+        "composer/installers": "^2.4",
+        "nickdnk/graph-sdk": "^7.0 || ^8.0",
         "oomphinc/composer-installers-extender": "^2.0"
     },
 	 "extra": { 
